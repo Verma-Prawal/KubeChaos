@@ -370,24 +370,6 @@ kubechaos -cron="0 * * * *" -chaos-type=in-pod-mixed-stress -intensity=5 -labels
 kubechaos -cron="*/30 * * * *" -chaos-type=in-pod-cpu-stress -intensity=7 -labels="app=web" -namespace=staging
 ```
 
-## Contributing
-
-1. Fork the repository
-2. Create a feature branch
-3. Make your changes
-4. Add tests
-5. Submit a pull request
-
-## License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
-## Support
-
-- **Issues**: [GitHub Issues](https://github.com/Verma-Prawal/kubechaos/issues)
-- **Discussions**: [GitHub Discussions](https://github.com/Verma-Prawal/kubechaos/discussions)
-- **Documentation**: [Wiki](https://github.com/Verma-Prawal/kubechaos/wiki)
-
 ## Acknowledgments
 
 - Inspired by Netflix's Chaos Monkey
@@ -395,19 +377,3 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 - Community contributions welcome!
 
 ---
-Commit History from Previous Development (before I shifted the project to new GitHub Account) -
-
-feat: implement pod deletion chaos experiment
-
-feat: add memory stress injection
-
-feat: implement process killing experiment
-
-feat: add cron-based experiment scheduling
-
-feat: implement label-based pod targeting
-
-test: add chaos experiment integration tests
-
-ci: configure GitHub Actions pipeline
-
